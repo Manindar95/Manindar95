@@ -1,16 +1,15 @@
-<h1 align="center">Manindar M</h1>
-<h3 align="center">Business Analyst | Requirements, Power BI, SQL</h3>
-<p align="center"><i>I turn business needs into requirements teams can build, and I build small products to test them.</i></p>
-
 <p align="center">
-  <!-- CONFIRM: use whichever website really loads (manindar.com or connect.manindar.com) -->
-  <a href="https://manindar.com/"><img src="https://img.shields.io/badge/PORTFOLIO-manindar.com-0A66C2?style=for-the-badge" alt="Portfolio"></a>
-  <!-- CONFIRM: your resume says /in/manindarm95, your LinkedIn post cards say /in/manindarm. Use the one that opens your profile. -->
-  <a href="https://www.linkedin.com/in/manindarm/"><img src="https://img.shields.io/badge/LINKEDIN-Manindar%20M-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:manindar.m95@gmail.com"><img src="https://img.shields.io/badge/EMAIL-manindar.m95%40gmail.com-444444?style=for-the-badge" alt="Email"></a>
+  <img src="assets/header.svg" alt="Manindar M, Business Analyst. Requirements, Power BI and SQL." width="100%">
 </p>
 
-<p align="center">Bengaluru, India</p>
+<h1 align="center">Manindar M</h1>
+
+<p align="center">
+  <b>Business Analyst</b><br>
+  <i>Requirements, data and delivery across GovTech, Fintech and SaaS projects</i>
+</p>
+
+<p align="center">Bengaluru, India &nbsp;|&nbsp; IST (UTC+5:30) &nbsp;|&nbsp; Open to Business Analyst roles</p>
 
 ---
 
@@ -18,19 +17,13 @@
 
 Business Analyst at Information Village since April 2023, delivering GovTech, Fintech and SaaS projects. Before BA, I worked in graphic design, business management and pre-sales.
 
-- **Requirements:** elicitation workshops, epics, user stories, acceptance criteria, BRDs and FRDs, traced through to UAT.
-- **Data and BI:** Power BI dashboards that combine ERP, CRM and SQL data (DAX, star schema).
-- **Delivery:** sprint execution, capacity planning, status reporting and SoP documentation.
+- **Requirements and gap analysis:** elicitation workshops and stakeholder interviews; epics, user stories, acceptance criteria, BRDs and FRDs with traceability through to UAT.
+- **Data and BI:** Power BI dashboards that combine ERP, CRM and SQL data, built with DAX and star-schema modelling.
+- **Delivery and governance:** sprint execution, capacity planning, status reporting, and SoP documentation across concurrent workstreams.
 - **Prototyping:** wireframes in Draw.io and working prototypes, so stakeholders react to something real before development starts.
 - **Builder:** I build small full-stack products with AI-assisted development, because specifying software gets better when you have built some.
 
-## How I work
-
-```text
-Elicit -> Analyse -> Specify -> Prototype -> Support the build -> UAT -> Deploy
-```
-
-## Toolbox
+## Technical expertise
 
 **Analysis and delivery**
 
@@ -80,8 +73,55 @@ ADD LATER, once the repo exists (this is the section that matters most for a BA)
 - SQL and Power BI case study on public data
 -->
 
-## Open to work
+## How I work
 
-Open to Business Analyst roles in Bengaluru and remote. Notice period: 30 days.
+```js
+const manindar = {
+  role: "Business Analyst",
+  specialisation: [
+    "Requirement and gap analysis",
+    "Epics, user stories and acceptance criteria",
+    "BRD / FRD with requirements traceability",
+    "Power BI dashboards on ERP, CRM and SQL data",
+    "UAT coordination and defect triage"
+  ],
+  approach: {
+    requirements: "Written so a tester can mark them pass or fail",
+    prototyping:  "Wireframes and prototypes before development starts",
+    delivery:     "Sprint execution, capacity planning, status reporting",
+    documentation: "SoPs and knowledge management"
+  },
+  lifecycle: "Elicit > Analyse > Specify > Prototype > Support the build > UAT > Deploy"
+};
+```
+
+## GitHub activity and contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manindar95/Manindar95/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Manindar95/Manindar95/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Manindar95/Manindar95/output/github-contribution-grid-snake.svg" />
+</picture>
+
+## Education
+
+- **MBA, International Business Management**, Jaipur National University
+- **B.Tech, Information Technology**, Anna University (Dr. Sivanthi Aditanar College of Engineering)
+- **Power BI Data Analyst specialization**, course certificate, 2025
+
+<!-- Dates left out on purpose: your resume and LinkedIn show different MBA dates. Add them once corrected. -->
+
+## Connect with me
+
+Want to talk requirements, UAT, Power BI, or a Business Analyst role? Reach out:
+
+<p>
+  <a href="http://www.manindar.com/"><img src="assets/badge-portfolio.svg" alt="Personal Portfolio: manindar.com"></a>
+  <a href="https://connect.manindar.com"><img src="assets/badge-linkhub.svg" alt="Link Hub: connect.manindar.com"></a>
+  <a href="https://www.linkedin.com/in/manindarm/"><img src="assets/badge-linkedin.svg" alt="LinkedIn: Manindar M"></a>
+  <a href="mailto:manindar.m95@gmail.com"><img src="assets/badge-email.svg" alt="Email: manindar.m95@gmail.com"></a>
+</p>
+
+<!-- CONFIRM: your resume says linkedin.com/in/manindarm95 and your LinkedIn post cards say /in/manindarm. Use the one that opens your profile. -->
 
 <p align="center"><i>Requirements first, then code.</i></p>
